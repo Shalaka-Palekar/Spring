@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;IOCProj08-StrategyDP-Spring&apos; to &apos;IOCProj09-StrategyDP-Spring&apos;" description="Rename resource &apos;IOCProj08-StrategyDP-Spring&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/IOCProj08-StrategyDP-Spring" name="IOCProj09-StrategyDP-Spring" stamp="1756462664331" updateReferences="true"/>
+</session>

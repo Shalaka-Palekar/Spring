@@ -1,0 +1,23 @@
+package com.nt.sbeans;
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.RequiredArgsConstructor;
+import lombok.Setter;
+
+
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@RequiredArgsConstructor
+public class Customer {
+	
+	@NotNull
+	private int cid;	
+	private String cname;
+	private String address;
+	private String camount;
+
+}

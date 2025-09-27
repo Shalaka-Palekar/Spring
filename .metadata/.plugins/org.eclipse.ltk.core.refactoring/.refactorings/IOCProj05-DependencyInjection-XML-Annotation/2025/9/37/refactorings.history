@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;applicationContext.xml&apos; to &apos;IOCProj13-PropertiesFileAndValueAnnotation/src/main/java/com.nt.config&apos;&#x0D;&#x0A;- Original project: &apos;IOCProj05-DependencyInjection-XML-Annotation&apos;&#x0D;&#x0A;- Destination element: &apos;IOCProj13-PropertiesFileAndValueAnnotation/src/main/java/com.nt.config&apos;&#x0D;&#x0A;- Original element: &apos;applicationContext.xml&apos;" description="Copy file" destination="=IOCProj13-PropertiesFileAndValueAnnotation/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.nt.config" element1="src/com/nt/config/applicationContext.xml" files="1" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1757485276125" units="0" version="1.0"/>
+</session>

@@ -1,0 +1,16 @@
+package com.nt.sbeans;
+
+import lombok.Getter;
+import lombok.Setter;
+
+
+@Getter
+@Setter
+public class Customer {
+	
+	private int cid;	
+	private String cname;
+	private String address;
+	private String camount;
+
+}

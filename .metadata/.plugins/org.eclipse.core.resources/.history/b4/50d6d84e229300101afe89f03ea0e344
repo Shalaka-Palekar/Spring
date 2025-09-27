@@ -1,0 +1,13 @@
+package com.nt.main;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class BootIocProj02MiniProjRealTimeDiApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(BootIocProj05MiniProjRealTimeDiApplication.class, args);
+	}
+
+}

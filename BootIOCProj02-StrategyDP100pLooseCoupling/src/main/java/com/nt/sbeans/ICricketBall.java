@@ -1,0 +1,7 @@
+package com.nt.sbeans;
+
+public interface ICricketBall {
+
+	public String bowling();
+	
+}
